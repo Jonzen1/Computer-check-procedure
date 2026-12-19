@@ -1,6 +1,6 @@
 Computer Check Procedure
 ========================
-https://oldyesoft.22web.org/goto/pcblog/?i=1
+https://oldyesoft.22web.org/goto/pcblog/
 
 ## 火牛 Power Supply/AC Adapter
 
