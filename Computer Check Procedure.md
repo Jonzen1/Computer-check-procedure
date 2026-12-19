@@ -17,28 +17,32 @@ https://oldyesoft.22web.org/goto/pcblog/
 ## BIOS
 
             一律先hold key後Power
-Sony:        F2/Assis, F11 boot menu
+**Sony**:        F2/Assis, F11 boot menu
 
 - ▲             先F3/F4後Power
 - ▲             For TR2E , [Esc] boot menu
 
-Lenovo:      F1, F12 boot nenu
+**Lenovo**:      F1, F12 boot nenu
 
 - ▲             Enter to interrupt startup
 
-DELL:        F2, F12 boot menu
+**DELL**:        F2, F12 boot menu
 
-Toshiba:     F2, Insert, Esc
+**Toshiba**:     F2, Insert, Esc
 
-Fujitsu:     F2/Support
+**Fujitsu**:     F2/Support
 
 - ▲平板:         Vol- & Power
 
-ASUS:        F2/Del
+**Microsoft**:   Vol+ & Power
+
+**ASUS**:        F2/Del
 
 - ▲電競掌機:      Vol- & Power
 
-Microsoft:   Vol+ & Power
+**MSI, Gigabyte** 底板 : Del
+
+**ASRock**: F2
 
 ## 電池
 
