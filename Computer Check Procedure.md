@@ -16,7 +16,7 @@ https://oldyesoft.22web.org/goto/pcblog/
 
 ## BIOS
 
-> 一律先hold key後Power
+> **一律先hold key後Power**
 
 **Sony**:        F2/Assis, F11 boot menu
 
@@ -46,6 +46,7 @@ https://oldyesoft.22web.org/goto/pcblog/
 **ASRock**: F2
 
 ## 電池
+Windows 8 or newer:
 
 ```
 powercfg /batteryreport
@@ -61,6 +62,10 @@ wmic memorychip get devicelocator, capacity, speed, partnumber, manufacturer
 ```
 ```
 wmic memorychip list full
+```
+Powershell:
+```
+Get-CimInstance -ClassName Win32_PhysicalMemory
 ```
 ---
 ![DDR to DDR4 centimetre](https://i.ytimg.com/vi/fBF8eIbHxyk/maxresdefault.jpg)
