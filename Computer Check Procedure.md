@@ -16,7 +16,7 @@ https://oldyesoft.22web.org/goto/pcblog/
 
 ## BIOS
 
-> 一律先hold key後Power
+> **一律先hold key後Power**
 
 **Sony**:        F2/Assis, F11 boot menu
 
