@@ -60,6 +60,7 @@ wmic memorychip list full
 
 ## 架生
 
+- [ ] Screwdriver
 - [ ] HDMI cable
 - [ ] VGA cable adapter
 - [ ] CHERRY G84-4100
