@@ -52,3 +52,23 @@ Full÷Design×100
 wmic memorychip get devicelocator, capacity, speed, partnumber, manufacturer
 
 wmic memorychip list full
+
+## 架生
+
+- [ ] HDMI cable
+- [ ] VGA cable adapter
+- [ ] CHERRY G84-4100
+- [ ] Microsoft Basic Optical Mouse / CHERRY Wheelmouse optical
+- [ ] USB hub (Orico/lenovo/Philips)
+- [ ] USB port extension (old Logitech one, 非延長線)
+- [ ] Battery powered, Bluetooth AUX speaker
+- [ ] AUX 3.5mm cable
+- [ ] USB WiFi Receiver
+---
+### USB Storage
+- [ ] DRIVER of USB WiFi Receiver
+- [ ] CoreTemp
+- [ ] CPU-Z
+- [ ] HWinfo32_64
+- [ ] CrystralDiskInfo
+### Ventoy Bootable USB
