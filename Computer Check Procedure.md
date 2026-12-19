@@ -46,18 +46,22 @@ https://oldyesoft.22web.org/goto/pcblog/
 
 ## 電池
 
+```
 powercfg /batteryreport
-
+```
+```
 %userprofile%
-
+```
 Full÷Design×100
 
 ## RAM
-
+```
 wmic memorychip get devicelocator, capacity, speed, partnumber, manufacturer
-
+```
+```
 wmic memorychip list full
-
+```
+---
 ![DDR to DDR4 centimetre](https://i.ytimg.com/vi/fBF8eIbHxyk/maxresdefault.jpg)
 ![DDR to DDR3 centimetre](https://www.szyunze.com/wp-content/uploads/2023/08/DDR-DDR2-DDR3-751x800.jpg)
 
