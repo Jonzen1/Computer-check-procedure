@@ -87,3 +87,5 @@ wmic memorychip list full
 - [ ] HWinfo32_64
 - [ ] CrystralDiskInfo
 ### Ventoy Bootable USB
+
+If issues occurred, disable Secure Boot.
